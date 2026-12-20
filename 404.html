@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0a0a0a">
+  <meta name="theme-color" content="#070c0a">
   <meta name="robots" content="noindex">
   <title>Nie znaleziono strony — Tomasz Głąbicki</title>
 
@@ -14,13 +14,15 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
     :root {
-      --bg: #0a0a0a; --text: #f5f5f5; --muted: #a0a0a0; --accent: #c9a87c; --border: #242424;
+      --bg: #070c0a; --text: #f2f5f0; --muted: #a8b3aa; --dim: #77837a;
+      --accent: #35d99a; --border: rgba(242,245,240,.1);
       --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
       --space: clamp(1.25rem, 4vw, 3rem);
     }
     html { background: var(--bg); color-scheme: dark; }
@@ -34,32 +36,51 @@
     a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
     header { padding: 1.25rem var(--space); border-bottom: 1px solid var(--border); }
-    .logo { font-size: .9rem; font-weight: 500; letter-spacing: .05em; text-transform: uppercase; }
+    .logo { font-weight: 600; letter-spacing: -.01em; }
+    .logo em { font-style: normal; color: var(--accent); }
 
     main { flex: 1; display: flex; align-items: center; padding: 4rem var(--space); }
-    .box { width: 100%; max-width: 1200px; margin: 0 auto; }
-    .code { font-size: clamp(5rem, 22vw, 11rem); font-weight: 600; line-height: 1; letter-spacing: -.04em; color: var(--accent); }
-    h1 { font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 600; letter-spacing: -.02em; line-height: 1.15; margin: 1rem 0 1rem; }
-    h1::after { content: ""; display: block; width: 3rem; height: 2px; background: var(--accent); margin-top: 1.25rem; }
-    p { color: var(--muted); font-size: 1.1rem; max-width: 460px; margin-bottom: 2rem; }
+    .box { width: 100%; max-width: 1240px; margin: 0 auto; }
+    .kicker {
+      font-family: var(--mono); font-size: .86rem; font-weight: 500;
+      letter-spacing: .14em; text-transform: uppercase; color: #fff;
+      display: flex; align-items: center; gap: .8rem; margin-bottom: 1.2rem;
+    }
+    .kicker::before { content: ""; width: 2.2rem; height: 3px; background: var(--accent); }
+    .kicker .dot { color: var(--accent); }
+    .code {
+      font-size: clamp(5.5rem, 24vw, 13rem); font-weight: 700; line-height: .95;
+      letter-spacing: -.035em; color: transparent;
+      -webkit-text-stroke: 1.5px rgba(242,245,240,.85);
+    }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.15; margin: 1.2rem 0 1rem; }
+    p { color: var(--muted); font-size: 1.1rem; max-width: 480px; margin-bottom: 2.2rem; }
 
     .btns { display: flex; gap: 1rem; flex-wrap: wrap; }
-    .btn { display: inline-block; padding: .85rem 1.6rem; font-size: .92rem; font-weight: 500; border: 1px solid transparent; border-radius: 2px; transition: background .25s, color .25s, border-color .25s; }
-    .btn-fill { background: var(--text); color: var(--bg); }
-    .btn-fill:hover { background: var(--accent); }
-    .btn-line { border-color: rgba(255,255,255,.35); }
+    .btn {
+      display: inline-block; padding: .85rem 1.7rem; font-size: .95rem; font-weight: 600;
+      border: 1px solid transparent; border-radius: 999px; white-space: nowrap;
+      transition: background .25s, color .25s, border-color .25s;
+    }
+    .btn-fill { background: var(--accent); color: #04120b; }
+    .btn-fill:hover { background: #5ce6b2; }
+    .btn-line { border-color: rgba(242,245,240,.3); }
     .btn-line:hover { border-color: var(--accent); color: var(--accent); }
 
-    footer { border-top: 1px solid var(--border); padding: 1.5rem var(--space); font-size: .85rem; color: #8a8a8a; }
+    footer { border-top: 1px solid var(--border); padding: 1.5rem var(--space); font-size: .85rem; color: var(--dim); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <a href="/tomasz-glabicki-portfolio/" class="logo">Tomasz Głąbicki</a>
+    <a href="/tomasz-glabicki-portfolio/" class="logo">Tomasz <em>Głąbicki</em></a>
   </header>
 
   <main>
     <div class="box">
+      <p class="kicker">Błąd <span class="dot">·</span> strona nie istnieje</p>
       <div class="code" aria-hidden="true">404</div>
       <h1>Nie znaleziono strony</h1>
       <p>Strona, której szukasz, nie istnieje albo została przeniesiona. Sprawdź, czy adres jest poprawny, albo wróć na stronę główną.</p>
