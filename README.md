@@ -9,6 +9,7 @@ Strona portfolio Tomasza Głąbickiego, twórcy filmowego i fotograficznego z Ra
 - **Żółw** (2026) — autor zdjęć, aktor · Stowarzyszenie FILMFORUM / KAMERALNE LATO
 - **Niespodzianka** (2026) — autor zdjęć, fokus · MOK „Amfiteatr”, Radom
 - **Tęskniłam** (2026) — operator kamery · MOK „Amfiteatr”, Radom
+- **Ostatnia karta** (2026) — fokus · MOK „Amfiteatr”, Radom
 - **Bym go kochała** (2026) — autor zdjęć · MOK „Amfiteatr”, Radom
 - **The Office Radom** (2025) — autor zdjęć, statysta · Stowarzyszenie FILMFORUM / KAMERALNE LATO
 
